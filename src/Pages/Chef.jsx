@@ -30,9 +30,9 @@ export default function Chefs() {
         style={{ backgroundImage: `url(${hero})` }}
       >
         <div className="px-32 pt-56 text-white">
-          <h1 className="text-[70px] font-serif font-semibold">Chef</h1>
+          <h1 className="text-[70px] font-serif font-semibold">Best Chefs</h1>
           <div className="flex gap-2 text-sm mt-5">
-            <span>Home</span>
+            <span>Homes</span>
             <span>{">"}</span>
             <span>Information</span>
             <span>{">"}</span>
